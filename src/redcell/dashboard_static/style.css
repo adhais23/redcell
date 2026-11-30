@@ -1,0 +1,42 @@
+/* RedCell dashboard — plain CSS, no frameworks. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #101418;
+  color: #e6e9ec;
+  line-height: 1.5;
+}
+header { padding: 1.5rem 2rem 0.5rem; }
+header h1 { margin: 0; font-size: 1.6rem; }
+.tagline { color: #9aa7b1; margin: 0.25rem 0 0; }
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+  padding: 1rem 2rem 2rem;
+}
+.card {
+  background: #1a2027;
+  border: 1px solid #2c353f;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+.card h2 { margin-top: 0; font-size: 1.15rem; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; margin: 0; }
+dt { color: #9aa7b1; }
+dd { margin: 0; overflow-wrap: anywhere; }
+.error { color: #ff8a80; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid #2c353f; }
+th { color: #9aa7b1; }
+button {
+  background: #2c6e4f; color: #fff; border: none; border-radius: 4px;
+  padding: 0.4rem 0.9rem; cursor: pointer; margin-bottom: 0.75rem;
+}
+button:hover { background: #35855f; }
+pre {
+  white-space: pre-wrap; overflow-wrap: anywhere;
+  background: #12161a; padding: 0.75rem; border-radius: 4px; font-size: 0.9rem;
+}
+ul { margin: 0; padding-left: 1.25rem; }

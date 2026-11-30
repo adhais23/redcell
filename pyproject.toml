@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redcell"
+version = "0.1.0"
+description = "Autonomous red-team engagement framework (authorized use only)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "RedCell contributors" }]
+dependencies = [
+    "httpx>=0.29",
+    "rich>=15",
+    "docker>=7.2",
+]
+
+[project.scripts]
+redcell = "redcell.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+redcell = ["dashboard_static/*", "data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

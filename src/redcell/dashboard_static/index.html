@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedCell Dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>RedCell Dashboard</h1>
+  <p class="tagline">Authorized engagements only. Audit trail is the source of truth.</p>
+</header>
+<main>
+  <section id="status" class="card">
+    <h2>Engagement status</h2>
+    <dl>
+      <dt>Name</dt><dd id="eng-name">—</dd>
+      <dt>Targets</dt><dd id="eng-targets">—</dd>
+      <dt>Operator</dt><dd id="eng-operator">—</dd>
+      <dt>Current phase</dt><dd id="eng-phase">—</dd>
+      <dt>Audit records</dt><dd id="eng-audit-count">—</dd>
+    </dl>
+    <p id="status-error" class="error" hidden></p>
+  </section>
+
+  <section id="mitre" class="card">
+    <h2>MITRE ATT&amp;CK coverage</h2>
+    <ul id="mitre-list"></ul>
+  </section>
+
+  <section id="findings" class="card">
+    <h2>Findings</h2>
+    <pre id="findings-content">No findings report yet.</pre>
+  </section>
+
+  <section id="audit" class="card">
+    <h2>Action log (latest first)</h2>
+    <button id="refresh-audit" type="button">Refresh</button>
+    <table>
+      <thead>
+        <tr><th>Time</th><th>Phase</th><th>Actor</th><th>Tool</th><th>Exit</th><th>Approved</th></tr>
+      </thead>
+      <tbody id="audit-body">
+        <tr><td colspan="6">No audit records yet.</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
